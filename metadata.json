@@ -1,0 +1,5 @@
+{
+  "name": "Easy English",
+  "description": "A cute and simple English vocabulary learning app for children aged 6-8.",
+  "requestFramePermissions": ["microphone"]
+}
